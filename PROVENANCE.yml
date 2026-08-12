@@ -1,0 +1,38 @@
+schema: brksynth-engine-provenance-v1
+engineId: BRKSYNTH_modal
+moduleId: design.myldy.brk-modal
+license: GPL-3.0-only
+modifiedWork: true
+modifiedDate: 2026-08-12
+upstream:
+  project: RipplerX
+  version: 1.5.18
+  repository: tiagolr/ripplerx
+  commit: e9f6537e5e3d6c648b2463e6a90f15e5f612bb75
+  author: Tiago Rodrigues / tiagolr and contributors
+  license: GPL-3.0
+downstream:
+  project: BRKSYNTH_modal
+  vendor: Myldy design / Ilya Tolstoukhov
+  year: 2026
+  modifications:
+    - dependency-free C++17 synth core
+    - fixed voice and modal capacities
+    - Stable, Reference and Wild sound paths
+    - deterministic BRK state and parameter identities
+    - sample-accurate lifecycle and parameter-ramp semantics
+    - reversible Full, Balanced, Economy and Draft quality policies
+    - architecture-specific four-lane modal processing
+    - conservative terminal-tail sleeping support
+publicPackage:
+  includes:
+    - DSP source
+    - public headers
+    - minimal CMake build
+    - license and provenance records
+  excludes:
+    - browser UI and AudioWorklet host
+    - BRKTRK integration host code
+    - factory-bank packaging tools
+    - profiling and regression harnesses
+    - private evidence corpus
